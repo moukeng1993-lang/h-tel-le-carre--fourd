@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOTEL LE CARRE - FOURD Accueil & reservation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&family=Fleur+De+Leah&family=Miss+Fajardose&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+</head>
+<body>
+    <!-- EN-TÊTE -->
+    <header>
+        <div class="logo">H<span>ÔTEL le CARRE-fourd</div>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#chambres">Chambres</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="hero">
+        <h1>Bienvenue à l'Hôtel le carre-fourd</h1>
+        <p>Le confort absolu et le raffinement au cœur de la ville.</p>
+        <a href="#reservation" class="btn">Réserver maintenant</a>
+    </section>
+
+    <!-- CHAMBRES -->
+    <section id="chambres">
+        <h2 class="section-title">Nos Chambres & Suites</h2>
+        <div class="rooms-grid">
+            
+            <!-- Chambre 1 -->
+            <div class="room-card">
+                <img src="img/istockphoto-1418784247-612x612.jpg" alt="Chambre Standard">
+                <div class="room-info">
+                    <h3>Chambre Standard</h3>
+                    <p>Idéale pour les voyageurs d'affaires ou les courts séjours. Lit Queen-size, Wi-Fi haut débit et climatisation.</p>
+                    <p class="price">50 000 FCFA / nuit</p>
+                    <button class="btn" onclick="selectRoom('Chambre Standard')">Choisir</button>
+                </div>
+            </div>
+
+            <!-- Chambre 2 -->
+            <div class="room-card">
+                <img src="img/roberto-nickson-emqnSQwQQDo-unsplash.jpg" alt="Chambre Deluxe">
+                <div class="room-info">
+                    <h3>Chambre Deluxe</h3>
+                    <p>Spacieuse avec vue panoramique, coin salon, minibar et salle de bain privative équipée.</p>
+                    <p class="price">85 000 FCFA / nuit</p>
+                    <button class="btn" onclick="selectRoom('Chambre Deluxe')">Choisir</button>
+                </div>
+            </div>
+
+            <!-- Chambre 3 -->
+            <div class="room-card">
+                <img src="img/point3d-commercial-imaging-ltd-oxeCZrodz78-unsplash.jpg" alt="Suite Présidentielle">
+                <div class="room-info">
+                    <h3>Suite Présidentielle</h3>
+                    <p>Luxe ultime avec salon privé, terrasse, jacuzzi et service d'étage disponible 24h/24.</p>
+                    <p class="price">150 000 FCFA / nuit</p>
+                    <button class="btn" onclick="selectRoom('Suite Présidentielle')">Choisir</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- RÉSERVATION -->
+    <section id="reservation" class="booking-section">
+        <h2 class="section-title">Réserver votre séjour</h2>
+        <form class="booking-form" id="bookingForm">
+            <div class="form-group">
+                <label for="nom">Nom complet :</label>
+                <input type="text" id="nom" required placeholder="Ex: Jean Makosso">
+            </div>
+            <div class="form-group">
+                <label for="telephone">Téléphone :</label>
+                <input type="tel" id="telephone" required placeholder="Ex: +242 06 000 0000">
+            </div>
+            <div class="form-group">
+                <label for="chambre">Type de chambre :</label>
+                <select id="chambre">
+                    <option value="Chambre Standard">Chambre Standard (50 000 FCFA)</option>
+                    <option value="Chambre Deluxe">Chambre Deluxe (85 000 FCFA)</option>
+                    <option value="Suite Présidentielle">Suite Présidentielle (150 000 FCFA)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="arrivee">Date d'arrivée :</label>
+                <input type="date" id="arrivee" required>
+            </div>
+            <div class="form-group">
+                <label for="depart">Date de départ :</label>
+                <input type="date" id="depart" required>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">Confirmer la réservation</button>
+            
+            <div id="confirmation-msg"></div>
+        </form>
+    </section>
+
+    <!-- CONTACT & PIED DE PAGE -->
+    <footer id="contact">
+        <p><strong>Hôtel le CARRE-fourd</strong> — Avenue des yaoundés 72, Mounkondo Qt sonaco!!!</p>
+        <p>Téléphone : +242 06 123 4567 | Email : contact@hotelecarre-fourd.cg</p>
+        <p style="margin-top: 10px; font-size: 0.9rem;">&copy; 2026 Hôtellecarre-fourd. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
